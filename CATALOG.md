@@ -30,6 +30,15 @@ From `site/chekhov.html` story listing, these titles are not present in the 201-
 - `site/resources/anton_chekhov_essay.html`
 - `site/resources/litmed_chekhov.html`
 
+## Additional non-play titles referenced by NYU LitMed (not exact matches in 201-title set)
+
+- A Boring Story
+- An Awkward Business
+- Hydrophobia
+- Late-Blooming Flowers
+- Neighbors
+- Perpetuum Mobile
+
 ## Supplemental non-Chekhov text
 
 - `site/oblomov.htm`
