@@ -18,7 +18,7 @@ id	category	title	original_url	source	snapshot_ts	local_page	fetch_status
 017	essay	Anton Chekhov: A Life	http://www.users.dircon.co.uk/~litrev/199707/102.html	none	-	pages/017-essay-anton-chekhov-a-life.html	missing
 018	essay	Anton P. Cechov: Ein Einf&uuml;hrung in Leben und Werk	http://www.lpb.bwue.de/aktuell/bis/2_96/kluge.htm	none	-	pages/018-essay-anton-p-cechov-ein-einf-uuml-hrung-in-leben-und-werk.html	missing
 019	essay	Anton Chekhov 1881-1894	http://webserver.rcds.rye.ny.us/id/Literature/venessa-Chekhov.html	none	-	pages/019-essay-anton-chekhov-1881-1894.html	missing
-020	essay	Anton Chekhov 1894-1904	http://webserver.rcds.rye.ny.us/id/Literature/Literaturepagesw.html	none	-	pages/020-essay-anton-chekhov-1894-1904.html	missing
+020	essay	Anton Chekhov 1894-1904	http://webserver.rcds.rye.ny.us/id/Literature/Literaturepagesw.html	wayback-retry	19970702131505	pages/020-essay-anton-chekhov-1894-1904.html	ok
 021	essay	Biographie d'Anton Tchekov	http://www.ac-strasbourg.fr/Pedagogie/Lettres/LAROCHE/LECTURE/Tchekovbio.htm	none	-	pages/021-essay-biographie-d-anton-tchekov.html	missing
 022	essay	Antis&eacute;mitisme et Sexualit&eacute;	http://www.mk.net/~pontis/texte/texte22.htm	none	-	pages/022-essay-antis-eacute-mitisme-et-sexualit-eacute.html	missing
 023	essay	brief biography	http://www.colby.edu/personal/djmaccar/chekhov.html	none	-	pages/023-essay-brief-biography.html	missing
@@ -46,6 +46,6 @@ id	category	title	original_url	source	snapshot_ts	local_page	fetch_status
 045	quote	Excerpts from his letters	http://www.ipns.com/chekhov/letters.htm	wayback	19990209051106	pages/045-quote-excerpts-from-his-letters.html	ok
 046	quote	here	http://crpp0001.uqtr.uquebec.ca/www_wanderer/Webpaper/green_edge.html	wayback	19980207210927	pages/046-quote-here.html	ok
 047	quote	here	http://www.macatawa.org/~martin/buckimages/chekhov.html	none	-	pages/047-quote-here.html	missing
-048	quote	here	http://www.duke.edu/~laura/quotes.html	none	-	pages/048-quote-here.html	missing
+048	quote	here	http://www.duke.edu/~laura/quotes.html	wayback-retry	19990225142741	pages/048-quote-here.html	ok
 049	quote	here	http://www.webdesk.com/quotations/checkov.html	wayback	19970129233429	pages/049-quote-here.html	ok
 050	quote	here	http://www.teleport.com/~rohhan/cyzann/wr_chek1.html	none	-	pages/050-quote-here.html	missing
