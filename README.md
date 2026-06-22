@@ -8,6 +8,7 @@ Local archive of ibiblio/archived Chekhov resources with preserved relative link
 - Additional ibiblio Chekhov story pages (non-play list from `site/chekhov.html`)
 - Reminiscences/conversations: `site/gorky.htm`, `site/kuprin.htm`, `site/bunin.htm`
 - Quotes/essays hubs from provided archives in `site/resources/`
+- External-link closure mirror (Wayback-first) in `site/closure/`
 - Supplemental non-Chekhov page: `site/oblomov.htm`
 - Local navigation page: `site/library.html`
 
@@ -20,6 +21,13 @@ python3 -m http.server 8000
 Open:
 
 - `http://localhost:8000/site/library.html`
+- `http://localhost:8000/site/closure/index.html`
+
+## External Link Closure Mirror
+
+- Build/rebuild mirror from extracted targets: `scripts/mirror_external_sources.sh`
+- Retry unresolved captures only: `scripts/backfill_missing_closure.sh`
+- Source-page outbound links are stripped in `site/closure/pages/*.html`
 
 ## Refresh core 201 mirror
 

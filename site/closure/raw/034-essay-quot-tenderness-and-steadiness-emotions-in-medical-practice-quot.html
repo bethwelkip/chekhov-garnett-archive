@@ -1,0 +1,1306 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>Project MUSE - Tenderness and Steadiness: Emotions in Medical Practice</title>
+  <link rel="search" type="application/opensearchdescription+xml"
+    title="Search Project MUSE from your browser's Searchbar"
+    href="/plugins/muse-opensearch.xml" />
+              
+  <script type="text/javascript" src="/plugins/installsearch.js"></script>
+  <link rel="shortcut icon" href="/favicon.ico" />
+ 
+
+ 
+ <link href="/template2011/css/detail.css?v=1.1" rel="stylesheet" type="text/css" />
+   <!--[if IE 7]>
+    <link rel="stylesheet" type="text/css" href="/template2011/css/detail_ie7.css" />
+  <![endif]-->
+  <!--[if IE 6]>
+    <link rel="stylesheet" type="text/css" href="/template2011/css/detail_ie6.css" />
+  <![endif]-->
+ 
+  <script type="text/javascript" src="/template2011/js/jquery.js"></script>
+  <!--<script type="text/javascript" src="/template2011/js/jquery-1.5.1.min.js"></script>-->
+  <script type="text/javascript" src="/template2011/js/jquery-ui-1.8.1.min.js"></script>
+  <script type="text/javascript" src="/template2011/js/jquery.selectbox-0.5.js"></script>
+  <script type="text/javascript" src="/template2011/js/header.js"></script>
+  <!--<script type="text/javascript" src="/template2011/js/jquery.qtip2.min.js"></script> -->
+  <script type="text/javascript" src="//cdn.jsdelivr.net/qtip2/2.2.0/jquery.qtip.min.js"></script>
+  <link href="/template2011/css/jquery.qtip2.css" rel="stylesheet" type="text/css" />
+
+  
+
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  <script type="text/javascript">
+  
+
+
+    $(document).ready(function() {
+	
+	
+	
+	$(".toggle_container").hide();
+
+	$("h2.trigger").click(function(){
+		$(this).toggleClass("active").next().slideToggle("slow");
+	});
+	$("h4.trigger").click(function(){
+		$(this).toggleClass("active").next().slideToggle("slow");
+	});
+	  $(".tab_content").hide(); 
+      $("ul.tabs li:first").addClass("active").show(); 
+      $(".tab_content:first").show();  
+
+      $("ul.tabs li").click(function() {
+        $("ul.tabs li").removeClass("active"); 
+        $(this).addClass("active"); 
+        $(".tab_content").hide(); 
+
+        var activeTab = $(this).find("a").attr("href"); 
+        $(activeTab).fadeIn(); 
+        return false;
+      });
+	  
+  
+    
+   });   
+  </script>
+  
+
+<script type="text/javascript" src="/template2011/js/jquery.truncator.js"></script>
+<script type="text/javascript">
+  $(document).ready(function() {
+    trunc_descriptions();
+  });
+    
+  function trunc_descriptions() {
+    var moretext = "show more";
+    var lesstext = "show less";
+    
+    var display_length = 650;
+    
+    $('.description').truncate({
+      max_length: display_length,
+      more: moretext,
+      less: lesstext
+    });
+  }
+</script>
+
+
+
+<script type="text/javascript">
+  $(document).ready(function() {
+    $('#recommend_email').submit(
+      function( evt ) {
+        var email = $('#email_address').val();
+        var ajax = '1';
+        var eid = $('#eid').val();
+        var result = $.post('/cgi-bin/email_link.cgi', {
+          'email': email,
+          'eid': eid,
+          'ajax':ajax
+        },
+        function( data, txtStatus ) {
+          $('#email_result').text(data);
+        });
+        
+        evt.preventDefault();
+    });
+  });
+</script>
+
+<script type="text/javascript">
+  var addthis_config = {
+    "data_track_clickback":true,
+    ui_508_compliant: true,
+    services_exclude:'email'
+  };
+  addthis_config.data_use_cookies = false;
+
+  var addthis_share = { 
+      templates: {
+        twitter: 'check out {{url}} (from @ProjectMUSE)'
+      }
+  }	
+</script>
+<script type="text/javascript" src="https://s7.addthis.com/js/250/addthis_widget.js?pubid=ra-4ecb5479089cb81a"></script>
+
+
+
+  
+
+<script type="text/javascript">
+  $(document).ready(function() {
+    $('#browse_hover').qtip({
+		content: '<div class="tab_listings" id="flyout">  <div class="browse_tab_bar">    <ul style="font-family: Arial,Arial,Helvetica,sans-serif; font-size: 15px;" class="select_tabs">      <li class="active">Research Areas</li>      <li><a href="/browse_titles.html">Titles</a></li>      <li><a href="/browse_publishers.html">Publishers</a></li>      <li><a href="/browse/titles/all?browse_view_type=list&limit_content_type=book">Books</a></li>      <li><a href="/browse/titles/all?browse_view_type=list&limit_content_type=journal">Journals</a></li>    </ul>  </div>  <div class="listing">    <div class="left">          <span style="font-size: 13px"><a href="/browse/area_and_ethnic_studies">Area and Ethnic Studies</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/art_and_architecture">Art and Architecture</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/creative_writing">Creative Writing</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/education">Education</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/film_theater_and_performing_arts">Film, Theater, and Performing Arts</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/history">History</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/language_and_linguistics">Language and Linguistics</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/library_science_and_publishing">Library Science and Publishing</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/literature">Literature</a></span><br /><br />        </div>    <div class="right">          <span style="font-size: 13px"><a href="/browse/medicine_and_health">Medicine and Health</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/music">Music</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/philosophy">Philosophy</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/religion">Religion</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/science_technology_and_mathematics">Science, Technology, and Mathematics</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/social_sciences">Social Sciences</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/studies_by_time_period">Studies by Time Period</a></span><br /><br />          <span style="font-size: 13px"><a href="/browse/womens_studies_gender_and_sexuality">Women\'s Studies, Gender, and Sexuality</a></span><br /><br />        </div>   <div class="clear"></div>  </div></div>',
+		show: {
+			event: "mouseover"
+		},
+		hide: {
+			fixed: true,
+			delay: 300,
+			event: "mouseout"
+		},
+		position: {
+			my: "topCenter",
+			at: "topCenter",
+			target: $('.site_block')
+		},
+		style: {
+			tip: false,
+			border: 15,
+			width: "91%",
+			classes: "ui-tooltip-light ui-tooltip-rounded ui-tooltip-shadow"
+		}
+	});
+  });
+</script>
+
+
+
+
+<!-- ACCESS STATEMENT -->
+<script type="text/javascript">
+  
+  
+  
+  $(document).ready(function() {
+
+    
+   $.ajax({
+      url: '/cgi-bin/access_statement_ajax.cgi',
+      type: 'POST',
+      data: {
+        object_type : 'home'
+      },
+      datatype: 'json',
+      success: function(json)
+		{
+		var response = jQuery.parseJSON(json);  
+		
+		if (response.access_limit == "subscription:Y")
+		  {
+		  if ($('#setSubscriptionLimit'))
+		    {
+		    $('#setSubscriptionLimit').val("subscription:Y");
+		    }
+		  }
+	        $('#access_message').html(response.access_statement);
+
+	        if (response.has_object_access == 1)
+		  {
+		  $('#title_access_icon').addClass('access_yes');
+		  }
+		else
+		  {
+		  $('#title_access_icon').addClass('access_no');
+		  }
+
+		$('#title_access_icon').show();
+	      }
+	});
+  });
+
+</script>
+<!-- ACCESS STATEMENT -->
+
+
+
+
+<script type="text/javascript">
+
+ function getCookie(w){
+	cName = "";
+	pCOOKIES = new Array();
+	pCOOKIES = document.cookie.split('; ');
+	for(bb = 0; bb < pCOOKIES.length; bb++){
+		NmeVal  = new Array();
+		NmeVal  = pCOOKIES[bb].split('=');
+		if(NmeVal[0] == w){
+			cName = unescape(NmeVal[1]);
+		}
+	}
+	return cName;
+	}
+	
+</script>
+
+
+
+<!-- google -->
+<meta name="citation_publisher" content="The Johns Hopkins University Press">
+<meta name="citation_journal_title" content="Literature and Medicine">
+<meta name="citation_title" content="Tenderness and Steadiness: Emotions in Medical Practice">
+<meta name="citation_author" content="John L. Coulehan">
+<meta name="citation_volume" content="14">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="222">
+<meta name="citation_lastpage" content="236">
+<meta name="citation_year" content="1995">
+<meta name="citation_issn" content="1080-6571">
+<meta name="citation_fulltext_html_url" content="https://muse.jhu.edu/journals/literature_and_medicine/v014/14.2coulehan.html">
+<meta name="citation_doi" content="10.1353/lm.1995.0027">
+<!-- /google -->
+
+
+
+
+
+
+
+
+
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-58347753-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+</head>
+<body>
+
+<div class="header">
+
+
+<div id="access_statement">
+  <span id="access_message">
+  
+    We are unable to display your institutional affiliation without JavaScript turned on. <a href="http://muse.jhu.edu/cgi-bin/login.cgi" class="login_status">(Log In)</a>
+  
+  </span>
+  
+</div>
+
+
+<a href="/">
+<img src="/template2011/images/logo.png" class="logo" alt="Project MUSE" height="97" width="217" /></a>
+
+<div class="utility">
+	<ul>
+		<li><a href="/about/index.html">About</a></li>
+		<li><a href="/about/contact.html">Contact</a></li>
+		<li><a href="/about/tools/help.html">Help</a></li>
+		<li><a href="/about/tools/index.html">Tools</a></li>
+		<li><a href="/about/order/index.html">Order</a></li>
+		<li><a class="hugbox utility-last" href="/cgi-bin/export_citations.cgi">Saved Citations (<span id="saved_citation_count">0</span>)</a></li>
+	</ul>
+</div>
+
+<div class="about_nav">
+	<ul>
+		<!--<li><a href="/about/tools/index.html">for Researchers</a></li>-->
+		<li><a href="/about/librarians/index.html">for Librarians</a></li>
+		<li><a href="/about/publishers/index.html">for Publishers</a></li>
+		<li><a href="/search/advanced#firstLoad" id="advanced_search">Advanced Search</a></li>
+	</ul>
+</div>
+
+<div class="function">
+	<div class="func_fields">
+		<div>
+      		<a href="/browse"><img id="browse_hover" class="browse" alt="Browse Book and Journal Content on Project MUSE" src="/template2011/images/browse.gif" /></a>
+      		<div class="or">OR</div>
+
+      		<form method="get" action="/results" class="searchform" id="search">
+				<fieldset class="main_search">
+          			<div class="search">
+            			<input type="hidden" name="searchtype" value="regular" />
+            			<input tabindex="1" type="text" value="Search" class="search_box" id="main_search" name="search_term" />
+            			<select class="search_select" name="filtered_content" id="filtered_content">
+							<option value="content">Content</option>
+							<option value="title">Title</option>
+							<option value="author">Author</option>
+							<option value="publisher">Publisher</option>
+					  	</select>
+				<input type="hidden" name="limits" id="setSubscriptionLimit" value="">
+            			<input class="go" type="image" alt="Go" src="/template2011/images/search_go.gif" />
+           			</div>
+       			</fieldset>
+       			
+      		</form>
+    	</div>
+	</div><!--func_fields -->
+</div><!--function -->
+
+</div><!--header -->
+
+
+
+
+
+
+
+<div class="site">
+  <div class="site_block">
+    <div class="breadcrumb">
+     <a href="/browse_research.html">Browse</a> &gt;
+     
+       <a href="/browse/literature">Literature</a>
+     
+    </div>
+
+    <div class="content">
+      
+
+      <p class="format format_icon"><a href="?sid=muse&pid=MUSE&genre=article&issn=0278-9671&eissn=1080-6571&title=Literature%20and%20Medicine&atitle=Tenderness%20and%20Steadiness%3A%20Emotions%20in%20Medical%20Practice&volume=14&issue=2&spage=222&epage=236&date=1995&aulast=John%20L.%20Coulehan&aufirst=">Find using OpenURL</a></p>
+      
+      
+
+      
+      
+      <div id="article-title" style="font-family:Georgia,Georgia,serif;border-bottom: medium none;color: #4C3D16;font-size: 21px; font-weight: normal;margin: 0; padding: 0 0 5px;">Tenderness and Steadiness: Emotions in Medical Practice</div>
+      <div class="contrib" style="font-size: 15px;">
+        
+        
+          
+          <a href="/results?section1=author&search1=John L. Coulehan">John L. Coulehan</a>
+        
+      </div>
+
+      <div class="designation" style="clear:both;border-top:  1px solid #D0C7AF;border-bottom:  1px solid #D0C7AF; margin: 10px 0;padding: 1px 0;">
+        <p style="margin: 0; padding:0;font-size:11px;"><span style="font-weight:bold;">From: </span> 
+          <a href="/journals/literature_and_medicine">Literature and Medicine</a> <br /><a href="/journals/literature_and_medicine/toc/lm14.2.html">Volume 14, Number 2, Fall 1995</a>
+          <br />
+          pp. 222-236 | 10.1353/lm.1995.0027
+        </p>
+      </div>
+
+      
+      <div class="abstract">
+        <span style="font-weight:bold;margin:0;font-size:14px;">In lieu of an abstract, here is a brief excerpt of the content:</span>
+        <p style="margin:0;">
+<i>Literature and Medicine</i> 14.2 (1995) 222-236<br>
+<blockquote>"Oh, Daddy, can't you give her something to make her
+stop screaming?" asked Nick.</blockquote>
+<blockquote>"No. I haven't any anæsthetic," his father said. "But
+her screams are not important. I don't hear them because they are
+not important."</blockquote>
+<p>In Ernest Hemingway's "Indian Camp," Nick's father has just
+explained to Nick that the woman is screaming in pain because "all
+her muscles are trying to get the baby born" (p. 92). He cannot,
+however, focus his attention on her pain because, in order to help
+her, he must concentrate on delivering the baby. "Hearing" the
+screams would not help and might actually compromise the task at
+hand. This quotation illustrates in a dramatic way the tension
+between emotion and reason in medical practice. Nick's father
+appears to be a kindly and courageous physician -- he has, after
+all, just left his fishing campsite, rowed across the lake at
+night, and walked to the Indian camp to perform an emergency
+Caesarian section with only a "jack-knife and . . . nine-foot,
+tapered gut leaders" (p. 94)--yet he believes that emotional
+vulnerability in this situation will impair his professional
+performance. He decides to remain detached from the woman's
+screams. He delivers the baby successfully, but the woman's
+husband, lying wounded from a cut foot and unable to leave his
+bunk, kills himself. By shutting himself off from the woman's pain,
+the doctor fails to recognize its power and danger.</p>
+<p>Such detachment has long been considered a necessary condition
+for medical practice. The appropriate stance of physicians
+vis-à-vis their patients has variously been termed "clinical
+distance," "detached concern," and "compassionate detachment." Sir
+William Osler, for example, wrote that physicians should adopt a
+"judicious measure of obtuseness" by which they become relatively
+"insensible" to the slings and arrows of involvement with patients.
+Medical educators have traditionally given two reasons why patient
+care demands substantial emotional and psychological distance
+between physician and patient. First, detachment protects the
+physician from being personally overwhelmed and paralyzed by a
+patient's pain and suffering. Unlike the boy Nick in Hemingway's
+story, the physician cannot turn away from the task at hand. The
+medical student who faints at the sight of blood becomes an
+accomplished surgeon, at least in part by learning to disconnect
+from the emotional side of the experience. Perhaps in this context
+the word <i>barrier</i> offers a better metaphor. Although
+physicians are physically close to their patients, they
+(metaphorically) wear protective clothing -- gowns and masks -- to
+shield themselves from emotion. This process of building barriers
+begins in gross anatomy laboratory and develops over many years of
+socialization in the culture of medicine.</p>
+<p>The second reason for detachment is to protect the patient. In
+this view, medical decisions ought to be objective, uninfluenced by
+feelings and biases. Herman L. Blumgart, for example, writes that
+detachment is necessary to prevent loss of objectivity and
+perspective. An emotional response may bias clinical judgment,
+compromising patient care. Hence the tradition that physicians
+ought not treat their loved ones. Emotional vulnerability, strong
+attachment, or repulsion -- all greatly impair doctoring. The
+ordinary emotional responses of day-to-day practice interfere less,
+but are still undesirable insofar as they compromise the ideal of
+objectivity.</p>
+<p>Despite the perceived need for detachment, physicians almost
+universally agree that they should nevertheless connect in some way
+with their patients. Physicians think they ought to be
+compassionate, develop good rapport, cultivate bedside manner, and
+demonstrate the art of medicine. An abstract motivation for "doing
+good" is not sufficient: doctors should be concerned about their
+patients as individuals. In order to connect with patients, doctors
+must somehow transcend the barrier and bridge the distance, while
+still maintaining the ability to detach when necessary.</p>
+<p>I have long been interested in the tension between connection
+and detachment, subjectivity and objectivity, in medical practice.
+Early in my own experience, the traditional formulation of detached
+concern seemed plausible, a kind of attenuated relationship in
+which some mild or abstract feeling was permitted but rigorously
+monitored. I seized upon the concept of empathy as a bridge between
+detachment and concern. Defined variously by scholars from
+different...</p>
+</p>
+      </div>
+      
+
+    
+    
+    
+      <br class="clearBoth" />
+
+      
+            <!-- BEGIN LOGIN-->
+      <div id="login-box-container">
+        <div id="login-box-header" >
+            <p id="login" class="box-nav">You must be logged in through an institution that subscribes to this journal or book to access the full text.</p>
+        </div>
+
+        <form id="login-box" method="POST" action="https://muse.jhu.edu/cgi-bin/login.cgi">
+          <input type="hidden" name="type" value="summary">
+          <input type="hidden" name="url" value="/journals/literature_and_medicine/v014/14.2coulehan.html">
+          
+          <!--<input type="hidden" name="auth" value="0">-->
+          
+          <div id="shibboleth-container">
+            <div id="shibboleth-box">
+              <div id="shibboleth-head">Shibboleth</div>
+              <p>Shibboleth authentication is only available to registered institutions.</p>
+              <select name="institution">
+                <option value="">Choose your institution</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.aber.ac.uk%2Fshibboleth">Aberystwyth University</option>
+                
+                <option value="https%3A%2F%2Fidp.acs-schools.com%2Fopenathens">ACS Schools</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.allegheny.edu%2Fidp%2Fshibboleth">Allegheny College</option>
+                
+                <option value="https%3A%2F%2Fidp.american.edu%2Fidp%2Fshibboleth">American University</option>
+                
+                <option value="https%3A%2F%2Fidp.anglia.ac.uk%2Fopenathens">Anglia Ruskin University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aasu.edu">Arizona State University</option>
+                
+                <option value="https%3A%2F%2Fidp.aucb.ac.uk%2Foala%2Fmetadata">Arts University Bournemouth</option>
+                
+                <option value="https%3A%2F%2Fidp.bangor.ac.uk%2Fshibboleth">Bangor University</option>
+                
+                <option value="https%3A%2F%2Fbathspa.ac.uk%2Foala%2Fmetadata">Bath Spa University</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fbncidp">Biblioteca de Catalunya</option>
+                
+                <option value="https%3A%2F%2Fidp.bishopg.ac.uk%2Fshibboleth">Bishop Grosseteste University</option>
+                
+                <option value="https%3A%2F%2Fidp.bournemouth.ac.uk%2Foala%2Fmetadata">Bournemouth University</option>
+                
+                <option value="https%3A%2F%2Fsso.brown.edu%2Fidp%2Fshibboleth">Brown University</option>
+                
+                <option value="https%3A%2F%2Fidp.brunel.ac.uk%2Fentity">Brunel University (New)</option>
+                
+                <option value="https%3A%2F%2Fshib.bucknell.edu%2Fidp%2Fshibboleth">Bucknell University</option>
+                
+                <option value="https%3A%2F%2Fidp.calpoly.edu%2Fidp%2Fshibboleth">California Polytechnic State University-San Luis Obispo</option>
+                
+                <option value="https%3A%2F%2Fidp.csudh.edu%2Fidp%2Fshibboleth">California State University, Dominguez Hills</option>
+                
+                <option value="https%3A%2F%2Fshib-idp.its.csufresno.edu%2Fidp%2Fshibboleth">California State University, Fresno</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.fullerton.edu%2Fidp%2Fshibboleth">California State University, Fullerton</option>
+                
+                <option value="https%3A%2F%2Fidp.canterbury.ac.uk%2Fshibboleth">Canterbury Christ Church University</option>
+                
+                <option value="https%3A%2F%2Fidp.cardiff.ac.uk%2Fshibboleth">Cardiff University</option>
+                
+                <option value="https%3A%2F%2Fidp.uni-oldenburg.de%2Fidp%2Fshibboleth">Carl von Ossietzky Universität Oldenburg</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Acarleton.edu">Carleton College</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Acase.edu">Case Western Reserve University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aclemson.edu">Clemson University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Acolumbia.edu">Columbia University</option>
+                
+                <option value="https%3A%2F%2Fshibidp.cit.cornell.edu%2Fidp%2Fshibboleth">Cornell University</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fcsicidp">CSIC</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Adartmouth.edu">Dartmouth College</option>
+                
+                <option value="https%3A%2F%2Fidp2.dcu.ie%2Fidp%2Fprofile%2FMetadata%2FSAML">Dublin City University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aduke.edu">Duke University</option>
+                
+                <option value="https%3A%2F%2Fidp.iadt.ie%2Fidp%2Fshibboleth">Dun Laoghaire Institite of Art Design and Technology</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.edgehill.ac.uk%2Fshibboleth">Edge Hill University</option>
+                
+                <option value="https%3A%2F%2Fshib1.napier.ac.uk%2Fentity">Edinburgh Napier University</option>
+                
+                <option value="https%3A%2F%2Fidp.cc.ehime-u.ac.jp%2Fidp%2Fshibboleth">Ehime University</option>
+                
+                <option value="https%3A%2F%2Fidp.elon.edu%2Fidp%2Fshibboleth">Elon University</option>
+                
+                <option value="https%3A%2F%2Fsso.eur.nl%2Fopensso">Erasmus University Rotterdam</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.falmouth.ac.uk%2Fidp%2Fshibboleth">Falmouth University</option>
+                
+                <option value="https%3A%2F%2Fidentity.fu-berlin.de%2Fidp-fub">Freie Universität Berlin</option>
+                
+                <option value="https%3A%2F%2Fshibboleth-idp.uni-goettingen.de%2Funi%2Fshibboleth">Georg-August-Universität Göttingen</option>
+                
+                <option value="https%3A%2F%2Fshib.gcu.ac.uk%2Fidp%2Fshibboleth">Glasgow Caledonian University</option>
+                
+                <option value="https%3A%2F%2Fidp.goldsmiths.ac.uk%2Fidp%2Fshibboleth">Goldsmiths, University of London</option>
+                
+                <option value="https%3A%2F%2Ftestidp.edugate.ie%2Fidp%2Fshibboleth">HEAnet</option>
+                
+                <option value="https%3A%2F%2Fshib-idp01.iic.hokudai.ac.jp%2Fidp%2Fshibboleth">Hokkaido University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Ahumboldt.edu">Humboldt State University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aiu.edu">Indiana University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Ajmu.edu">James Madison University</option>
+                
+                <option value="https%3A%2F%2Fdlib-jiscidp.edina.ac.uk%2Fidp%2Fshibboleth">JISC Executive New</option>
+                
+                <option value="https%3A%2F%2Fshib.uni-mainz.de%2Fidp%2Fshibboleth">Johannes Gutenberg-Universität Mainz</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Ajohnshopkins.edu">Johns Hopkins</option>
+                
+                <option value="https%3A%2F%2Fkclidp.kcl.ac.uk%2Fidp%2Fshibboleth">King's College London</option>
+                
+                <option value="https%3A%2F%2Fidp.kingston.ac.uk%2Fshibboleth">Kingston University London</option>
+                
+                <option value="https%3A%2F%2Fauthidp1.iimc.kyoto-u.ac.jp%2Fidp%2Fshibboleth">Kyoto University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Alafayette.edu">Lafayette College</option>
+                
+                <option value="https%3A%2F%2Fidp.lancs.ac.uk%2Fshibboleth">Lancaster University</option>
+                
+                <option value="https%3A%2F%2Fidp.leedstrinity.ac.uk%2Fshibboleth">Leeds Trinity University</option>
+                
+                <option value="https%3A%2F%2Fsso.cc.lehigh.edu%2Fsso%2Fsaml2%2Fidp%2Fmetadata.php">Lehigh University</option>
+                
+                <option value="https%3A%2F%2Fshib.hope.ac.uk%2Fidp%2Fshibboleth">Liverpool Hope University</option>
+                
+                <option value="https%3A%2F%2Fidp.londonmet.ac.uk%2Fentity">London Metropolitan University</option>
+                
+                <option value="https%3A%2F%2Flse.ac.uk%2Fidp">London School of Economics and Political Science</option>
+                
+                <option value="https%3A%2F%2Fidp.lboro.ac.uk%2Fshibboleth">Loughborough University (ATHENS)</option>
+                
+                <option value="https%3A%2F%2Fidp.mmu.ac.uk%2Fshibboleth">Manchester Metropolitan University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Amit.edu">Massachusetts Institute of Technology</option>
+                
+                <option value="https%3A%2F%2Fidp.nuim.ie%2Fidp%2Fshibboleth">Maynooth University</option>
+                
+                <option value="https%3A%2F%2Fservs.lib.meiji.ac.jp%2Fidp%2Fshibboleth">Meiji University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Amuohio.edu">Miami University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Amsu.edu">Michigan State University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Anyu.edu">New York University</option>
+                
+                <option value="https%3A%2F%2Fgateway.ncl.ac.uk%2Fidp%2Fshibboleth">Newcastle University</option>
+                
+                <option value="https%3A%2F%2Fidp.newman.ac.uk%2Fmetadata">Newman University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Ancsu.edu">North Carolina State University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Anau.edu">Northern Arizona University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Anmu.edu">Northern Michigan University</option>
+                
+                <option value="https%3A%2F%2Flogin.northumbria.ac.uk%2Fidp%2Fshibboleth">Northumbria University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Anorthwestern.edu">Northwestern University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aosu.edu">Ohio State University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aohio.edu">Ohio University Main Campus</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aohiolink.edu">OhioLink</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aodu.edu">Old Dominion University</option>
+                
+                <option value="https%3A%2F%2Fidp.ppke.hu%2Fidp%2Fshibboleth">Pázmány Péter Katolikus Egyetem</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Apsu.edu">Penn State</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.plymouth.ac.uk%2Fidp%2Fshibboleth">Plymouth University</option>
+                
+                <option value="https%3A%2F%2Fidp.princeton.edu%2Fidp%2Fshibboleth">Princeton University</option>
+                
+                <option value="https%3A%2F%2Fidp.purdue.edu%2Fidp%2Fshibboleth">Purdue University Main Campus</option>
+                
+                <option value="https%3A%2F%2Fshib2.qmu.ac.uk%2Fidp%2Fshibboleth">Queen Margaret University, Edinburgh</option>
+                
+                <option value="https%3A%2F%2Fidp.shibboleth.qmul.ac.uk%2Fidp%2Fshibboleth">Queen Mary, University of London</option>
+                
+                <option value="https%3A%2F%2Fqub.ac.uk%2Fshibboleth">Queen's University Belfast</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aramapo.edu">Ramapo College of New Jersey</option>
+                
+                <option value="https%3A%2F%2Fathens.regents.ac.uk%2Foala%2Fmetadata">Regent's University London</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.uni-bonn.de%2Fidp%2Fshibboleth">Rheinische Friedrich-Wilhelms-Universität Bonn</option>
+                
+                <option value="https%3A%2F%2Fshib.rcs.ac.uk%2Fshibboleth">Royal Conservatoire of Scotland</option>
+                
+                <option value="http%3A%2F%2Fidp.rhul.ac.uk%2Foala">Royal Holloway OALA</option>
+                
+                <option value="https%3A%2F%2Fsignon.rug.nl%2Fnidp%2Fsaml2%2Fmetadata">RUG</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Arutgers.edu">Rutgers, The State University of New Jersey</option>
+                
+                <option value="https%3A%2F%2Fidp.shu.ac.uk%2Fshibboleth">Sheffield Hallam University</option>
+                
+                <option value="https%3A%2F%2Fidp.soas.ac.uk%2Fentity">SOAS, University of London</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Astanford.edu">Stanford University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Astonybrook.edu">Stony Brook University</option>
+                
+                <option value="https%3A%2F%2Fiss-openathensla-runtime.swan.ac.uk%2Foala%2Fmetadata">Swansea University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Atamu.edu">Texas A & M University</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.nkp.cz%2Fidp%2Fshibboleth">The National Library of the Czech Republic</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Abuffalo.edu">The State University of New York at Buffalo</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aarizona.edu">The University of Arizona</option>
+                
+                <option value="https%3A%2F%2Fsaml.uvt.nl%2Fsaml2%2Fidp%2Fmetadata.php">Tilburg University</option>
+                
+                <option value="https%3A%2F%2Fshib-idp.ucl.ac.uk%2Fshibboleth">UCL (University College London)</option>
+                
+                <option value="https%3A%2F%2Fidp.unical.it%2Fidp%2Fshibboleth">UNICAL - Università della Calabria</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fucmidp">Universidad Complutense de Madrid</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fuaidp">Universidad de Alicante</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fugridp">Universidad de Granada</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fulpgcidp">Universidad de Las Palmas de Gran Canaria</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Funavidp">Universidad de Navarra</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fuvigoidp">Universidade de Vigo</option>
+                
+                <option value="https%3A%2F%2Fidp.unive.it%2Fidp%2Fshibboleth">Università Ca Foscari di Venezia</option>
+                
+                <option value="https%3A%2F%2Fidp.unica.it%2Fidp%2Fshibboleth">Università di Cagliari</option>
+                
+                <option value="https%3A%2F%2Fidp.unipi.it%2Fidp%2Fshibboleth">Università di Pisa</option>
+                
+                <option value="https%3A%2F%2Fidem.unisa.it%2Fidp%2Fshibboleth">Università di Salerno</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fuabidp">Universitat Autònoma de Barcelona</option>
+                
+                <option value="https%3A%2F%2Faai-logon.unibas.ch%2Fidp%2Fshibboleth">Universität Basel</option>
+                
+                <option value="https%3A%2F%2Faai-idp.unibe.ch%2Fidp%2Fshibboleth">Universität Bern</option>
+                
+                <option value="https%3A%2F%2Fidp.uni-bremen.de%2Fidp%2Fshibboleth">Universität Bremen</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fubidp">Universitat de Barcelona</option>
+                
+                <option value="https%3A%2F%2Fidp.uni-duisburg-essen.de%2Fidp%2Fshibboleth">Universität Duisburg-Essen</option>
+                
+                <option value="https%3A%2F%2Faai.unifr.ch%2Fidp%2Fshibboleth">Universität Freiburg</option>
+                
+                <option value="https%3A%2F%2Fidp.unige.ch%2Fidp%2Fshibboleth">Universität Genf</option>
+                
+                <option value="https%3A%2F%2Fidp.uni-heidelberg.de">Universität Heidelberg (Ruprecht-Karls-Universität)</option>
+                
+                <option value="https%3A%2F%2Fidp.uni-konstanz.de%2Fshibboleth-idp">Universität Konstanz</option>
+                
+                <option value="https%3A%2F%2Faai.rz.uni-leipzig.de%2Fidp%2Fshibboleth">Universität Leipzig</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Fuocidp">Universitat Oberta de Catalunya</option>
+                
+                <option value="https%3A%2F%2Fshib-idp.uni-osnabrueck.de%2Fidp%2Fshibboleth">Universität Osnabrück</option>
+                
+                <option value="https%3A%2F%2Fidp.uni-paderborn.de%2Fidp%2Fshibboleth">Universität Paderborn</option>
+                
+                <option value="https%3A%2F%2Fwww.rediris.es%2Fsir%2Furvidp">Universitat Rovira i Virgili</option>
+                
+                <option value="https%3A%2F%2Faai.unisg.ch%2Fidp%2Fshibboleth">Universität St. Gallen</option>
+                
+                <option value="https%3A%2F%2Fidp.uni-tuebingen.de%2Fshibboleth">Universität Tübingen</option>
+                
+                <option value="https%3A%2F%2Fidp.rrz.uni-koeln.de%2Fidp%2Fshibboleth">Universität zu Köln</option>
+                
+                <option value="https%3A%2F%2Faai-idp.uzh.ch%2Fidp%2Fshibboleth">Universität Zürich</option>
+                
+                <option value="https%3A%2F%2Faai.unil.ch%2Fidp%2Fshibboleth">Université de Lausanne</option>
+                
+                <option value="https%3A%2F%2Flogin.uaccess.leidenuniv.nl%2Fnidp%2Fsaml2%2Fmetadata">Universiteit Leiden</option>
+                
+                <option value="https%3A%2F%2Fsecure.uva.nl%2Fcas">Universiteit van Amsterdam</option>
+                
+                <option value="https%3A%2F%2Fhidp.ucc.ie%2Fidp%2Fshibboleth">University College Cork</option>
+                
+                <option value="https%3A%2F%2Fsso.ucd.ie%2Fidp%2Fshibboleth">University College Dublin</option>
+                
+                <option value="https%3A%2F%2Fshibserv.abdn.ac.uk%2Fshibboleth">University of Aberdeen</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Auab.edu">University of Alabama at Birmingham</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aalaska.edu">University of Alaska Statewide System</option>
+                
+                <option value="https%3A%2F%2Fidp.bath.ac.uk%2Fshibboleth">University of Bath</option>
+                
+                <option value="https%3A%2F%2Fidp.bham.ac.uk%2Fshibboleth">University of Birmingham</option>
+                
+                <option value="https%3A%2F%2Fshib.unibo.it%2Fidp%2Fshibboleth">University of Bologna</option>
+                
+                <option value="https%3A%2F%2Fidp.bris.ac.uk%2Fshibboleth">University of Bristol</option>
+                
+                <option value="https%3A%2F%2Fshib.raven.cam.ac.uk%2Fshibboleth">University of Cambridge</option>
+                
+                <option value="https%3A%2F%2Fshibidp.uclan.ac.uk%2Fidp%2Fshibboleth">University of Central Lancashire</option>
+                
+                <option value="https%3A%2F%2Fidp.chester.ac.uk%2Fshibboleth">University of Chester</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Auchicago.edu">University of Chicago</option>
+                
+                <option value="https%3A%2F%2Fboleth.chi.ac.uk%2Fidp%2Fshibboleth">University of Chichester</option>
+                
+                <option value="https%3A%2F%2Flogin.uoc.gr%2Fidp%2Fshibboleth">University of Crete</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Audayton.edu">University of Dayton</option>
+                
+                <option value="https%3A%2F%2Fidp.dundee.ac.uk%2Fshibboleth">University of Dundee</option>
+                
+                <option value="urn%3Amace%3Aac.uk%3Asdss.ac.uk%3Aprovider%3Aidentity%3Adur.ac.uk">University of Durham</option>
+                
+                <option value="https%3A%2F%2Flogin.uea.ac.uk%2Fentity">University of East Anglia (UEA)</option>
+                
+                <option value="https%3A%2F%2Fidp.ed.ac.uk%2Fshibboleth">University of Edinburgh</option>
+                
+                <option value="https%3A%2F%2Fidp0.essex.ac.uk%2Fshibboleth">University of Essex</option>
+                
+                <option value="https%3A%2F%2Felibrary.exeter.ac.uk%2Fidp%2Fshibboleth">University of Exeter</option>
+                
+                <option value="https%3A%2F%2Flogin.ufl.edu%2Fidp%2Fshibboleth">University of Florida</option>
+                
+                <option value="https%3A%2F%2Fidp.gla.ac.uk%2Fshibboleth">University of Glasgow</option>
+                
+                <option value="https%3A%2F%2Fidp.herts.ac.uk%2Fshibboleth">University of Hertfordshire</option>
+                
+                <option value="https%3A%2F%2Fidp.uhd.edu%2Fidp%2Fshibboleth">University of Houston-Downtown</option>
+                
+                <option value="https%3A%2F%2Fidp.hud.ac.uk%2Fshibboleth">University of Huddersfield - Athens</option>
+                
+                <option value="https%3A%2F%2Fshiblogin.hull.ac.uk%2Fidp%2Fshibboleth">University of Hull (Shibboleth)</option>
+                
+                <option value="https%3A%2F%2Fshibboleth.uic.edu%2Fshibboleth">University of Illinois at Chicago</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Auiuc.edu">University of Illinois at Urbana-Champaign</option>
+                
+                <option value="https%3A%2F%2Fidp.uoi.gr%2Fidp%2Fshibboleth">University of Ioannina</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Auiowa.edu">University of Iowa</option>
+                
+                <option value="https%3A%2F%2Fsid.kent.ac.uk%2Fshibboleth">University of Kent</option>
+                
+                <option value="https%3A%2F%2Fpassport01.leeds.ac.uk%2Fidp%2Fshibboleth">University of Leeds</option>
+                
+                <option value="https%3A%2F%2Fidp.le.ac.uk%2Fshibboleth">University of Leicester</option>
+                
+                <option value="https%3A%2F%2Fidp.ul.ie%2Fidp%2Fshibboleth">University of Limerick</option>
+                
+                <option value="https%3A%2F%2Fshib.manchester.ac.uk%2Fshibboleth">University of Manchester</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aumbc.edu">University of Maryland Baltimore County</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aumd.edu">University of Maryland College Park</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aumn.edu">University of Minnesota</option>
+                
+                <option value="https%3A%2F%2Faai-login.unine.ch%2Fidp%2Fshibboleth">University of Neuchâtel</option>
+                
+                <option value="https%3A%2F%2Fidp2.unr.edu%2Fidp%2Fshibboleth">University of Nevada, Reno</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Aunc.edu">University of North Carolina at Chapel Hill</option>
+                
+                <option value="http%3A%2F%2Fidp.northampton.ac.uk%2Foala%2Fmetadata">University of Northampton (IDP)</option>
+                
+                <option value="https%3A%2F%2Flogin.nd.edu%2Fidp%2Fshibboleth">University of Notre Dame</option>
+                
+                <option value="https%3A%2F%2Fidp.nottingham.ac.uk%2Fshibboleth">University of Nottingham</option>
+                
+                <option value="https%3A%2F%2Fregistry.shibboleth.ox.ac.uk%2Fidp">University of Oxford</option>
+                
+                <option value="https%3A%2F%2Fidp.port.ac.uk%2Fentity">University of Portsmouth - Legacy</option>
+                
+                <option value="https%3A%2F%2Freading.ac.uk%2Foala%2Fmetadata">University of Reading</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Arichmond.edu">University of Richmond</option>
+                
+                <option value="https%3A%2F%2Fdmz-shib-dg-01.dmz.roehampton.ac.uk%2Fidp%2Fshibboleth">University of Roehampton</option>
+                
+                <option value="https%3A%2F%2Fidp.uniroma3.it%2Fidp%2Fshibboleth">University of Roma TRE</option>
+                
+                <option value="https%3A%2F%2Fidp.shef.ac.uk%2Fshibboleth">University of Sheffield</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Asc.edu">University of South Carolina</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Ausf.edu">University of South Florida</option>
+                
+                <option value="https%3A%2F%2Fwebauth.soton.ac.uk%2Fshibboleth">University of Southampton</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Ausc.edu">University of Southern California</option>
+                
+                <option value="https%3A%2F%2Fidp.st-andrews.ac.uk%2Fshibboleth">University of St Andrews</option>
+                
+                <option value="https%3A%2F%2Fidp.shibboleth.stir.ac.uk%2Fshibboleth">University of Stirling</option>
+                
+                <option value="https%3A%2F%2Fnetlogin.strath.ac.uk%2Fshibboleth">University of Strathclyde</option>
+                
+                <option value="https%3A%2F%2Foala.surrey.ac.uk%2Foala%2Fmetadata">University of Surrey (Institutional Login)</option>
+                
+                <option value="https%3A%2F%2Fidp.sussex.ac.uk%2Fshibboleth">University of Sussex</option>
+                
+                <option value="https%3A%2F%2Fidp.arts.ac.uk%2Fentity">University of the Arts London</option>
+                
+                <option value="urn%3Amace%3Aac.uk%3Asdss.ac.uk%3Aprovider%3Aidentity%3Auhi.ac.uk">University of the Highlands and Islands</option>
+                
+                <option value="https%3A%2F%2Fathensla.uwe.ac.uk%2Foala%2Fmetadata">University of the West of England (UWE)</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Autah.edu">University of Utah</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Avirginia.edu">University of Virginia</option>
+                
+                <option value="https%3A%2F%2Fidp.trinity-cm.ac.uk%2Fshibboleth">University of Wales Trinity Saint David: Carmarthen / Lampeter</option>
+                
+                <option value="https%3A%2F%2Fidp.warwick.ac.uk%2Fidp%2Fshibboleth">University of Warwick</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Awashington.edu">University of Washington</option>
+                
+                <option value="https%3A%2F%2Fidp.wmin.ac.uk%2Fentity">University of Westminster</option>
+                
+                <option value="https%3A%2F%2Fidp.winchester.ac.uk%2Fshibboleth">University of Winchester</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Auww.edu">University of Wisconsin - Whitewater</option>
+                
+                <option value="https%3A%2F%2Fidp.uwm.edu%2Fidp%2Fshibboleth">University of Wisconsin-Milwaukee</option>
+                
+                <option value="https%3A%2F%2Fidp.worc.ac.uk%2Foala%2Fmetadata">University of Worcester</option>
+                
+                <option value="https%3A%2F%2Fshib.york.ac.uk%2Fshibboleth">University of York</option>
+                
+                <option value="https%3A%2F%2Fvushib-idp.vanderbilt.edu%2Fidp%2FShibboleth">Vanderbilt University</option>
+                
+                <option value="urn%3Amace%3Aincommon%3Avt.edu">Virginia Polytechnic Institute and State University</option>
+                
+                <option value="http%3A%2F%2Fstsfed.login.vu.nl%2Fadfs%2Fservices%2Ftrust">VU University Amsterdam</option>
+                
+                <option value="https%3A%2F%2Flogin.wustl.edu%2Fidp%2Fshibboleth">Washington University in St. Louis</option>
+                
+                <option value="https%3A%2F%2Fidp.yorksj.ac.uk%2Fshibboleth">York St John University - old, do not use</option>
+                
+              </select>
+              <div id="login-submit-button">
+                <button name="shibboleth_login" type="submit" value="shibboleth_login" />Go</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="muse-box">
+            <div id="muse-head">Project MUSE</div>
+			<p style="padding-bottom:0px;">For subscribing associations only. 
+            <ul style="padding-top:0px;">
+              <li><label for="user_name" class="label_block">User Name:</label><input type="text" name="user_name" id="user_name" class="input_text" style="width:95%" autocomplete="off"/></li>
+              <li><label for="pwd_field" class="label_block">Password:</label><input type="password" name="pwd_field" id="pwd_field" class="input_text" style="width:95%" autocomplete="off"/>
+              <div id="login-submit-button">
+                <button name="muse_login" type="submit" value="muse_login" />Go</button>
+              </div>
+            </ul>
+          </div>
+        </form>
+        <br class="clearBoth" />
+        <div id="login-error" style="display: none; text-align: center;">
+          <b>Incorrect username or password. Please ensure your browser has cookies enabled.<br />
+          If you continue to experience trouble, please <a href="/about/contact.html">contact technical support</a>.</b>
+        </div>
+        <div id="shibb-error" style="display: none; text-align: center;">
+          <b>Please select your institution to authenticate with Shibboleth.<br />
+          If you continue to experience trouble, please <a href="/about/contact.html">contact technical support</a>.</b>
+        </div>
+      </div>
+      <!-- END LOGIN -->
+
+      
+    
+    
+    </div>
+
+    <!-- right nav -->
+
+<script type="text/javascript">
+  $(document).ready(function() {
+ 	
+    
+    // Object Saved
+    $('#save_citation_link_unsaved').show();
+if (getCookie('MUSE_Citation_Saved') > 0)
+	{	
+
+    $.ajax({
+      url: '/cgi-bin/save_citation.cgi',
+      type: 'POST',
+      data: {
+        request_type : 'info',object_id : 20558
+      },
+      datatype: 'json',
+      success: function(json) {
+        var response = jQuery.parseJSON(json);
+
+        $('#saved_citation_count').html(response.citation_count);
+
+        
+        if (response.is_saved) {
+          $('#save_citation_link_unsaved').hide();
+          $('#save_citation_link_saved').show();
+        }
+        
+      }
+    });
+	}
+    // Object Saved
+    
+
+    <!-- View Citation -->
+    $('.view_citation').qtip({
+      content: {
+        text: 'Loading',
+        title: {
+          text: 'Citation',
+          button: 'Close'
+        },
+        ajax: {
+          position: {        
+          target: $('.view_citation'),
+          my: 'rightMiddle',
+          at: 'leftMiddle',
+          },
+          url:  '/cgi-bin/citations.cgi',
+          type: 'GET',
+          data: {
+            request_type : 'ajax',
+            object_type  : 'summary',
+            object_id    : 20558
+          },
+          success: function(data) {
+            this.set('content.text', data);
+            var tabs3 = $('#tabs', this.elements.content).tabs();
+            tabs3.tabs('select', 0);  
+          }
+        }
+      },
+      show: 'click',
+      hide: {
+        event: 'unfocus'
+      },
+      position: {
+        my: 'rightMiddle',
+        at: 'leftMiddle',
+        target: $('.view_citation')
+      },
+      style: {
+        border: {
+          width: '50', 
+          color: 'black',
+          radius: 80
+        },
+        width: '51%',
+        classes: 'ui-tooltip-dark ui-tooltip-rounded ui-tooltip-shadow'
+      }
+    }).bind('click', function(event){ event.preventDefault(); return false; });
+  
+    <!-- Save Citation -->
+    $('#save_citation').die('click');
+    $('#save_citation').live('click', function() {
+      $.ajax({
+        url: '/cgi-bin/save_citation.cgi',
+        type: 'POST',
+        data: {
+          request_type : 'save',
+          object_id    : 20558
+        },
+        datatype: 'json',
+        success: function(json) {
+          var response = jQuery.parseJSON(json);
+          $('#saved_citation_count').html(response.citation_count);
+          $('#save_citation_link_unsaved').hide();
+          $('#save_citation_link_saved').show();
+        }
+      });
+      return false;
+    });
+  });
+
+</script>
+
+
+<div class="right_nav">
+  
+   
+ 
+
+  
+  <div class="pub_image">
+    <img class="shadow" src="/images/colophon/hopkins.gif" />
+  </div>
+  
+
+
+
+  
+  <h2 class="rightnav box-nav research_areas_rightnav" id="research"><a title="Reasearch Areas" id="research" href="#">Research Areas</a></h2>
+  <ul class="rightnav" id="research-box">
+  
+    <li><a href="/browse/literature">Literature</a></li>
+  
+    <li><a href="/browse/medicine_and_health">Medicine and Health</a></li>
+  
+  </ul>
+  
+
+
+  
+
+ 
+  <h2 class="rightnav box-nav" id="recommend"><a title="Recommend" id="recommend" href="#">Recommend</a></h2>
+  <ul class="rightnav"  id="recommend-box">
+    <li class="email">Email a link to this page
+      <form action="/email_link" class="email" id="recommend_email">
+        <div>
+          <input type="hidden" name="eid"  id="eid" value="20558" />
+          <input type="hidden" name="ajax"  id="ajax" value="" />
+          <input type="text"  name="email" id="email_address"/>
+           <input type="submit" onclick="formSubmit()" value="Send" class="send_email" />
+          <p id="email_result"></p>
+        </div>
+      </form>
+    </li>
+  </ul>
+
+ 
+  
+
+  
+  
+    
+
+   	<ul class="addthis_toolbox addthis_default_style rightnav_links_share"
+	addthis:url="https://muse.jhu.edu/journals/literature_and_medicine/v014/14.2coulehan.html"
+	addthis:title="Project MUSE -  Tenderness and Steadiness: Emotions in Medical Practice ">
+  
+		<li><a class="addthis_button_citeulike"></a>
+		<a class="addthis_button_facebook"></a>
+		<a class="addthis_button_delicious"></a> 
+		<a class="addthis_button_twitter" tw:screen_name="ProjectMUSE"></a> 
+		<a class="addthis_button_google"></a> 
+		<a href="http://www.addthis.com/bookmark.php?v=250&amp;pubid=xa-4ecac55a1fd58a05" class="addthis_button_compact"></a></li>
+
+   
+      
+      <li class="rightsconnect">
+       
+	   
+	   
+           <a href="http://www.copyright.com/OpenURL/?sid=pd_pm02789671&servicename=all&issn=02789671&WT.mc_id=pd_pm02789671"><img src="/template2011/images/rightsconnect.gif" alt="Get Permissions" width="101" height="15" /></a>
+     </li>
+   
+   </ul>   
+   
+  <ul class="nav_links">
+
+    <!--<li class="rss"><a href="">Sign up for Alerts</a></li>-->
+    	
+    	<li><a href="/frequently_downloaded?filter=journal&filter_id=">Frequently Downloaded</a></li>
+    	
+    	
+
+
+  	  
+	  <li class="view_citation"><a href="/cgi-bin/citations.cgi?object_type=article&object_id=20558">View Citation</a></li>
+    
+ 
+    
+    <li class="last" id="save_citation_link_unsaved" style="display: none"><a id="save_citation" href="#">Save Citation</a></li>
+    <li class="last" id="save_citation_link_saved" style="display: none"><span style="color: #808080">Citation Saved</span></li>
+    
+  </ul>
+ 
+ 
+
+ 
+ 
+
+
+  
+  <h2 class="rightnav box-nav" id="related"><a title="Related Content" id="related" href="#">Related Content</a></h2>
+  <div class="related" id="related-box">
+    
+      <p>
+        <a href="/journals/perspectives_in_biology_and_medicine/toc/pbm.31.1.html"><img src="/images/journals/coverImages/pbmcoversmall.gif" alt="When Doctors Get Sick" class="shadow" /></a> <br />
+        <a href="/journals/perspectives_in_biology_and_medicine/toc/pbm.31.1.html">When Doctors Get Sick</a> <br />
+      </p>
+    
+      <p>
+        <a href="/journals/perspectives_in_biology_and_medicine/toc/pbm.33.2.html"><img src="/images/journals/coverImages/pbmcoversmall.gif" alt="Coping Strategies of Selected Physicians" class="shadow" /></a> <br />
+        <a href="/journals/perspectives_in_biology_and_medicine/toc/pbm.33.2.html">Coping Strategies of Selected Physicians</a> <br />
+      </p>
+    
+      <p>
+        <a href="/journals/kennedy_institute_of_ethics_journal/toc/ken.25.1.html"><img src="/images/journals/coverImages/kencoversmall.gif" alt="&lt;i&gt;What Doctors Feel: How Emotions Affect the Practice of Medicine&lt;/i&gt; by Danielle Ofri (review)" class="shadow" /></a> <br />
+        <a href="/journals/kennedy_institute_of_ethics_journal/toc/ken.25.1.html"><i>What Doctors Feel: How Emotions Affect the Practice of Medicine</i> by Danielle Ofri (review)</a> <br />
+      </p>
+    
+  </div>
+  
+  <div class="legend">
+    <ul>
+      <li class="access">You have access to this content</li>
+      <li class="free">Free sample </li>
+      <li class="open">Open Access</li>
+      <li class="none">Restricted Access </li>
+    </ul>
+  </div>
+</div>
+
+
+
+
+<!-- right nav -->
+
+    
+    <div class="clear"></div>
+
+  </div>
+</div>
+
+
+
+
+
+
+<div class="footer">
+
+<div class="additional_footer">
+<div class="left">
+<h2>Welcome to Project MUSE</h2>
+<p style="font-size: 13px">Use the simple Search box at the top of the page or the Advanced Search linked from the top of the page to find book and journal content. Refine results with the filtering options on the left side of the Advanced Search page or on your search results page. Click the Browse box to see a selection of books and journals by: Research Area, Titles A-Z, Publisher, Books only, or Journals only.</p>
+</div>
+
+
+<div class="right">
+  <h2> Connect with Project MUSE </h2>
+
+  <ul>
+    <li class="facebook"><a href="https://facebook.com/projectmuse">Join our Facebook Page</a></li>
+    <li class="twitter"><a href="https://twitter.com/ProjectMUSE">Follow us on Twitter</a></li>
+  </ul>
+</div>
+
+</div> <!-- footer -->
+  <div class="main_footer">
+    <p>
+      Project MUSE | 2715 North Charles Street | Baltimore, Maryland USA 21218 | (410) 516-6989 |
+      <a href="/about/index.html">About</a> |
+      <a href="/about/contact.html">Contact</a> |
+      <a href="/about/tools/help.html">Help</a> |
+      <a href="/about/tools/index.html">Tools</a> |
+      <a href="/about/order/index.html">Order</a>
+    </p>
+
+<p>&copy;2015 Project MUSE.  Produced by <a href="http://www.press.jhu.edu/">The Johns Hopkins University Press</a>  in collaboration with <a href="http://www.library.jhu.edu/">The Milton S. Eisenhower Library.</a>
+    </p>
+  </div>
+</div> <!-- footer -->
+
+<div id="cover1_content" style="display: none">
+  <h3>Cover 1</h3>
+</div>
+
+<div id="cover2_content" style="display: none">
+  <h3>Cover 2</h3>
+</div>
+
+<div id="cover3_content" style="display: none">
+  <h3>Cover 3</h3>
+</div>
+
+<script type="text/javascript" src="/template2011/js/muse.js"></script>
+
+
+
+<div id="searchProgress" style="display: none;
+                                width: 170px;
+                                height: 55px;
+                                background-color: #fff;
+                                border: 2px solid #c4c4c4;
+                                margin: 13% 35%;
+				position: fixed;
+                                padding: 20px;
+                                z-index: 99999;
+                                /*--CSS3 Box Shadows--*/
+                                box-shadow: 0 0 10px rgba(100, 100, 100, 5); 
+                            -webkit-box-shadow: 0 0 10px rgba(100, 100, 100, 5); 
+                            -moz-box-shadow: 0 0 10px rgba(100, 100, 100, 5);
+                                /*--CSS3 Rounded Corners--*/
+                                -webkit-border-radius: 7px;
+                                -moz-border-radius: 7px;
+                                border-radius: 7px;
+				top: 25%;
+				left: 50%;
+				margin-left: -90px;
+				text-align: center;">
+<img src="/template2011/images/ajax-loader.gif" />
+<p style="margin-top: 10px;
+          color: #888;
+          font: normal 800 1em Arial, sans-serif;">
+
+
+Please wait . . .
+</p>
+</div>
+
+ 
+
+ 
+
+</body>
+</html>
