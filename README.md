@@ -1,39 +1,32 @@
-# Chekhov Stories Archive (Garnett Layout)
+# Chekhov Stories Archive (Expanded)
 
-Local archive of the ibiblio Constance Garnett Chekhov collection pages, preserving original relative-link layout.
+Local archive of ibiblio/archived Chekhov resources with preserved relative links where possible.
 
-## What this repo contains
+## Included
 
-- `site/garnett.htm`: the collection index page
-- `site/*.htm`: the linked story pages (three-digit filenames)
-- `sync.sh`: re-sync script to fetch/update files from ibiblio
-- `SOURCE.md`: source attribution and copyright note
+- Core Garnett set: `site/garnett.htm` + `site/001.htm` ... `site/201.htm`
+- Additional ibiblio Chekhov story pages (non-play list from `site/chekhov.html`)
+- Reminiscences/conversations: `site/gorky.htm`, `site/kuprin.htm`, `site/bunin.htm`
+- Quotes/essays hubs from provided archives in `site/resources/`
+- Supplemental non-Chekhov page: `site/oblomov.htm`
+- Local navigation page: `site/library.html`
 
-## Sync or refresh files
-
-```bash
-./sync.sh
-```
-
-Optionally choose a different output directory:
-
-```bash
-./sync.sh site
-```
-
-## Quick local preview
-
-From this repo root:
+## Local read
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000/site/garnett.htm`.
+Open:
 
-## Publish to GitHub
+- `http://localhost:8000/site/library.html`
+
+## Refresh core 201 mirror
 
 ```bash
-git remote add origin <your-repo-url>
-git push -u origin main
+./sync.sh
 ```
+
+## Source attribution
+
+See `SOURCE.md` and `CATALOG.md`.
