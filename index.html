@@ -4,9 +4,185 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Chekhov Stories Archive</title>
-  <meta http-equiv="refresh" content="0; url=site/library.html" />
+  <meta name="description" content="A quiet reading room for Chekhov stories, essays, reminiscences, and archive notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+  />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("chekhov-theme");
+        var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.classList.add("dark");
+      } catch (error) {}
+    })();
+  </script>
 </head>
-<body>
-  <p>Open <a href="site/library.html">site/library.html</a>.</p>
+<body class="" data-progress-page="false">
+  <div class="reading-progress" data-reading-progress aria-hidden="true"><span></span></div>
+  
+    <header class="site-header">
+      <div class="shell topbar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">Chekhov</span>
+          <span class="brand-subtitle">Stories Archive</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <ul>
+            
+                  <li>
+                    <a href="index.html" class="active">Library</a>
+                  </li>
+                
+                  <li>
+                    <a href="stories/index.html" class="">Stories</a>
+                  </li>
+                
+                  <li>
+                    <a href="archive/index.html" class="">Archive</a>
+                  </li>
+                
+                  <li>
+                    <a href="resources/index.html" class="">Resources</a>
+                  </li>
+                
+          </ul>
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            aria-label="Toggle light and dark mode"
+          >
+            <span class="theme-toggle-sun" aria-hidden="true">Light</span>
+            <span class="theme-toggle-moon" aria-hidden="true">Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+  
+  <main class="page-main">
+    
+      <section class="hero shell">
+        <h1>Chekhov <span>Stories Archive</span></h1>
+        <p class="hero-copy">
+          Public-domain translations, archive notes, and recovered reference pages recast in a
+          reading-first interface with light and dark mode.
+        </p>
+        <div class="hero-stats">
+          <div><strong>201</strong><span>Garnett stories</span></div>
+          <div><strong>70</strong><span>dated archive texts</span></div>
+          <div><strong>50</strong><span>closure records</span></div>
+        </div>
+      </section>
+
+      <section class="shell section-block">
+        <h2 class="eyebrow">Selected stories</h2>
+        <div class="featured-grid">
+          
+                <a class="featured-card" href="stories/the-lady-with-a-dog-197.html">
+                  <span class="featured-title">The Lady with a Dog</span>
+                  <span class="featured-year">1917</span>
+                </a>
+              
+                <a class="featured-card" href="stories/ward-no-6-w6-01.html">
+                  <span class="featured-title">Ward No. 6</span>
+                  <span class="featured-year">1892</span>
+                </a>
+              
+                <a class="featured-card" href="stories/the-steppe-148.html">
+                  <span class="featured-title">The Steppe</span>
+                  <span class="featured-year">1919</span>
+                </a>
+              
+                <a class="featured-card" href="stories/the-black-monk-blackmonk.html">
+                  <span class="featured-title">The Black Monk</span>
+                  <span class="featured-year">1894</span>
+                </a>
+              
+                <a class="featured-card" href="stories/gooseberries-gooseb.html">
+                  <span class="featured-title">Gooseberries</span>
+                  <span class="featured-year">1898</span>
+                </a>
+              
+                <a class="featured-card" href="stories/the-darling-darling.html">
+                  <span class="featured-title">The Darling</span>
+                  <span class="featured-year">1899</span>
+                </a>
+              
+        </div>
+        <div class="section-action">
+          <a class="ghost-button" href="stories/index.html">Browse the full collection</a>
+        </div>
+      </section>
+
+      <section class="section-grid-wrap">
+        <div class="shell section-grid">
+          <a class="section-card" href="stories/index.html">
+            <p class="eyebrow">Story index</p>
+            <h3>Browse the archive</h3>
+            <p>
+              Dated story listings from the broader archive, plus the complete 201-story Garnett
+              collection grouped by English publication volume.
+            </p>
+          </a>
+          <a class="section-card" href="archive/index.html">
+            <p class="eyebrow">External archive</p>
+            <h3>Recovered references</h3>
+            <p>
+              50 Wayback and closure records, with local copies and recovery status.
+            </p>
+          </a>
+          <a class="section-card" href="resources/index.html">
+            <p class="eyebrow">Resources</p>
+            <h3>Notes and reminiscences</h3>
+            <p>
+              Archive notes, source attribution, memoirs by Gorky, Kuprin, and Bunin, plus
+              supplemental reading.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <section class="shell epigraph-block">
+        <blockquote>
+          "Don't tell me the moon is shining; show me the glint of light on broken glass."
+        </blockquote>
+        <p>- Anton Chekhov</p>
+      </section>
+    
+  </main>
+  
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <section>
+          <h2>Chekhov Stories Archive</h2>
+          <p>
+            A reading room for the stories, essays, and letters of Anton Pavlovich Chekhov
+            (1860-1904), rebuilt from the local archive with a reusable reading interface.
+          </p>
+        </section>
+        <section>
+          <p class="eyebrow">Read</p>
+          <ul class="footer-links">
+            <li><a href="stories/index.html">Story index</a></li>
+            <li><a href="archive/index.html">External archive</a></li>
+            <li><a href="resources/index.html">Editorial notes</a></li>
+          </ul>
+        </section>
+        <section>
+          <p class="eyebrow">About</p>
+          <p>
+            The raw archive remains in <code>site/</code>. The reader pages are generated from modular
+            data files so the same UI can render every story consistently.
+          </p>
+        </section>
+      </div>
+    </footer>
+  
+  <script src="assets/app.js"></script>
 </body>
 </html>

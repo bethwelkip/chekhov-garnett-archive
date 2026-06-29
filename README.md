@@ -1,6 +1,7 @@
-# Chekhov Stories Archive (Expanded)
+# Chekhov Stories Archive
 
-Local archive of ibiblio/archived Chekhov resources with preserved relative links where possible.
+Reading-first static site built from the local Chekhov archive. The original mirrored HTML remains in
+`site/`, while the generated reader UI lives at the repo root and is rebuilt from modular data files.
 
 ## Included
 
@@ -12,6 +13,23 @@ Local archive of ibiblio/archived Chekhov resources with preserved relative link
 - Supplemental non-Chekhov page: `site/oblomov.htm`
 - Local navigation page: `site/library.html`
 
+## Build the Reader
+
+```bash
+node scripts/build-reader.mjs
+```
+
+This regenerates:
+
+- `index.html`
+- `stories/`
+- `archive/`
+- `resources/`
+- `assets/`
+- `data/`
+
+The raw source archive under `site/` is left intact and can still be inspected directly.
+
 ## Local read
 
 ```bash
@@ -19,6 +37,13 @@ python3 -m http.server 8000
 ```
 
 Open:
+
+- `http://localhost:8000/`
+- `http://localhost:8000/stories/index.html`
+- `http://localhost:8000/archive/index.html`
+- `http://localhost:8000/resources/index.html`
+
+Raw archive pages are still available, for example:
 
 - `http://localhost:8000/site/library.html`
 - `http://localhost:8000/site/closure/index.html`

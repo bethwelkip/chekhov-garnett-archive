@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Source & Attribution - Chekhov Stories Archive</title>
+  <meta name="description" content="Where the archive came from, how it was mirrored, and the baseline copyright note." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+  />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("chekhov-theme");
+        var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.classList.add("dark");
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body class="page-story" data-progress-page="true">
+  <div class="reading-progress" data-reading-progress aria-hidden="true"><span></span></div>
+  
+    <header class="site-header">
+      <div class="shell topbar">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">Chekhov</span>
+          <span class="brand-subtitle">Stories Archive</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <ul>
+            
+                  <li>
+                    <a href="../index.html" class="">Library</a>
+                  </li>
+                
+                  <li>
+                    <a href="../stories/index.html" class="">Stories</a>
+                  </li>
+                
+                  <li>
+                    <a href="../archive/index.html" class="">Archive</a>
+                  </li>
+                
+                  <li>
+                    <a href="index.html" class="active">Resources</a>
+                  </li>
+                
+          </ul>
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            aria-label="Toggle light and dark mode"
+          >
+            <span class="theme-toggle-sun" aria-hidden="true">Light</span>
+            <span class="theme-toggle-moon" aria-hidden="true">Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+  
+  <main class="page-main">
+    
+      <section class="shell story-page">
+        
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        
+              <li>
+                
+                <a href="../index.html">Library</a>
+              </li>
+            
+              <li>
+                <span class="crumb-separator">/</span>
+                <a href="index.html">Resources</a>
+              </li>
+            
+              <li>
+                <span class="crumb-separator">/</span>
+                <span>Source & Attribution</span>
+              </li>
+            
+      </ol>
+    </nav>
+  
+        <article class="story-article">
+          <header class="story-header">
+            <p class="eyebrow">Reference note</p>
+            <h1>Source & Attribution</h1>
+            <ul class="story-metadata">
+              <li>Archive notes</li>
+            </ul>
+            <p class="source-note">
+              Source file:
+              <a href="../SOURCE.md">SOURCE.md</a>
+            </p>
+          </header>
+
+          <div class="prose-reading">
+            <h2>Source and Attribution</h2>
+<p>This archive is mirrored from:</p>
+<ul>
+<li>`https://www.ibiblio.org/eldritch/ac/jr/garnett.htm`</li>
+<li>Linked story pages under `https://www.ibiblio.org/eldritch/ac/jr/`</li>
+</ul>
+<p>Collection page attribution (as listed on source page):</p>
+<ul>
+<li>Stories by Anton Chekhov</li>
+<li>Translated by Constance Garnett</li>
+<li>Scanned/edited/annotated by James Rusk</li>
+</ul>
+<h3>Copyright note</h3>
+<p>Chekhov's original works and many Garnett translations are generally public domain in the U.S., but you should still verify copyright status for your jurisdiction and usage.</p>
+          </div>
+
+          <nav class="story-pagination" aria-label="Resource navigation">
+            <a href="index.html">Back to resources</a>
+          </nav>
+        </article>
+      </section>
+    
+  </main>
+  
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <section>
+          <h2>Chekhov Stories Archive</h2>
+          <p>
+            A reading room for the stories, essays, and letters of Anton Pavlovich Chekhov
+            (1860-1904), rebuilt from the local archive with a reusable reading interface.
+          </p>
+        </section>
+        <section>
+          <p class="eyebrow">Read</p>
+          <ul class="footer-links">
+            <li><a href="../stories/index.html">Story index</a></li>
+            <li><a href="../archive/index.html">External archive</a></li>
+            <li><a href="index.html">Editorial notes</a></li>
+          </ul>
+        </section>
+        <section>
+          <p class="eyebrow">About</p>
+          <p>
+            The raw archive remains in <code>site/</code>. The reader pages are generated from modular
+            data files so the same UI can render every story consistently.
+          </p>
+        </section>
+      </div>
+    </footer>
+  
+  <script src="../assets/app.js"></script>
+</body>
+</html>
