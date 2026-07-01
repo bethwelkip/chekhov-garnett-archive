@@ -569,6 +569,65 @@ html.dark .theme-toggle-moon {
   border-top: 1px solid color-mix(in oklab, var(--rule) 68%, transparent);
 }
 
+.story-index-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 1.15rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  background: color-mix(in oklab, var(--paper) 95%, var(--secondary));
+}
+
+.story-index-size,
+.story-index-size-options,
+.story-index-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.story-index-label {
+  color: var(--marginalia);
+  font-family: "Atkinson Hyperlegible", "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.story-index-size-button,
+.story-index-button {
+  min-height: 2.2rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--paper);
+  color: color-mix(in oklab, var(--foreground) 78%, transparent);
+  font-family: "Atkinson Hyperlegible", "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.story-index-size-button[data-active="true"] {
+  background: var(--accent-soft);
+  border-color: color-mix(in oklab, var(--accent) 40%, var(--border));
+  color: var(--foreground);
+}
+
+.story-index-status {
+  margin: 0;
+  color: var(--marginalia);
+  font-size: 0.84rem;
+  text-align: center;
+}
+
+.story-index-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
 .story-row {
   display: flex;
   align-items: baseline;
@@ -641,6 +700,72 @@ html.dark .theme-toggle-moon {
   font-size: 0.85rem;
 }
 
+.reader-mode-bar {
+  position: sticky;
+  top: 5.35rem;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: min(100%, 48rem);
+  margin: 0 auto 1rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  background: color-mix(in oklab, var(--paper) 92%, transparent);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-soft);
+}
+
+.reader-mode-toggle,
+.reader-page-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.reader-mode-toggle {
+  padding: 0.2rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--paper);
+}
+
+.reader-mode-button,
+.reader-page-button {
+  min-height: 2.4rem;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: color-mix(in oklab, var(--foreground) 78%, transparent);
+  font-family: "Atkinson Hyperlegible", "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.reader-mode-button[data-active="true"] {
+  background: var(--accent-soft);
+  color: var(--foreground);
+}
+
+.reader-page-button {
+  border-color: var(--border);
+}
+
+.reader-page-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.reader-page-status {
+  margin: 0;
+  color: var(--marginalia);
+  font-size: 0.84rem;
+  text-align: center;
+}
+
 .story-pagination {
   display: flex;
   flex-wrap: wrap;
@@ -664,6 +789,35 @@ html.dark .theme-toggle-moon {
   color: var(--foreground);
   font-size: 1.12rem;
   line-height: 1.82;
+}
+
+.prose-reading-paged[hidden],
+.prose-reading-scroll[hidden] {
+  display: none !important;
+}
+
+.reader-sheet {
+  min-height: min(70vh, 56rem);
+  padding: clamp(1.2rem, 2vw, 1.7rem);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  background: color-mix(in oklab, var(--paper) 94%, var(--secondary));
+  box-shadow: var(--shadow-soft);
+}
+
+.reader-sheet > * + * {
+  margin-top: 1.12em;
+}
+
+.prose-reading-paged p:first-of-type::first-letter,
+.prose-reading-paged P:first-of-type::first-letter {
+  float: none;
+  padding: 0;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
 }
 
 .prose-reading > * + * {
@@ -869,6 +1023,10 @@ html.dark .theme-toggle-moon {
   border-top: 1px solid var(--rule);
 }
 
+.page-story[data-reading-mode="paged"][data-reader-last-page="false"] .story-pagination {
+  display: none;
+}
+
 .footer-grid {
   display: grid;
   grid-template-columns: 1.2fr 0.9fr 1fr;
@@ -933,6 +1091,37 @@ html.dark .theme-toggle-moon {
     padding-top: 4.75rem;
   }
 
+  .reader-mode-bar {
+    top: 8.9rem;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .reader-mode-toggle,
+  .reader-page-nav,
+  .story-index-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .reader-page-status {
+    order: -1;
+  }
+
+  .story-index-pagination {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .story-index-size {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .story-index-status {
+    order: -1;
+  }
+
   .story-row,
   .featured-card {
     flex-direction: column;
@@ -944,6 +1133,7 @@ html.dark .theme-toggle-moon {
   }
 
   .story-header,
+  .reader-mode-bar,
   .prose-reading,
   .story-pagination {
     width: 100%;
